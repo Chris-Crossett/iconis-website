@@ -8,11 +8,13 @@ export default function AboutSection() {
       <div className="about-section__inner">
         <FadeIn>
           <div className="about-section__content">
-            <div className="about-section__photo-wrap">
-              <div className="about-section__photo">
-                <img src={IMAGES.shellie} alt="Shellie Crossett" />
+            {IMAGES.shellie && (
+              <div className="about-section__photo-wrap">
+                <div className="about-section__photo">
+                  <img src={IMAGES.shellie} alt="Shellie Crossett" />
+                </div>
               </div>
-            </div>
+            )}
             <div className="about-section__text">
               <span className="about-section__label">Our Founder</span>
               <h2 className="about-section__name">Shellie Crossett</h2>

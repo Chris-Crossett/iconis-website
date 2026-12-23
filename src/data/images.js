@@ -1,4 +1,5 @@
 // All images owned by Iconis Bioceuticals — served from /images/
+// null = original not recovered yet; the site hides that image until a file is added.
 
 const IMAGES = {
   // Branding
@@ -15,14 +16,14 @@ const IMAGES = {
   flaxseed: "/images/flaxseed.jpg",
   sawPalmetto: "/images/saw-palmetto.jpg",
   bVitamins: "/images/b-vitamins.jpg",
-  berberine: "/images/berberine.jpg",
-  antioxidants: "/images/antioxidants.jpg",
-  chromium: "/images/chromium.jpg",
+  berberine: null,
+  antioxidants: null,
+  chromium: null,
 
   // FIXE marketing & lifestyle
   fixeBanner: "/images/fixe-banner.jpg",
-  fixeMenHair: "/images/fixe-men-hair.jpg",
-  fixeHowTo: "/images/fixe-how-to.jpg",
+  fixeMenHair: null,
+  fixeHowTo: null,
   yellowCouch: "/images/yellow-couch.jpg",
   menModel: "/images/men-model.jpg",
   fixeProduct: "/images/fixe-product.jpg",
@@ -30,7 +31,7 @@ const IMAGES = {
   // Supplement facts labels
   fixeSupFacts: "/images/fixe-sup-facts.jpg",
   migraSupFacts1: "/images/migra-sup-facts-1.jpg",
-  migraSupFacts2: "/images/migra-sup-facts-2.jpg",
+  migraSupFacts2: null,
   glysemaSupFacts1: "/images/glysema-sup-facts-1.jpg",
   glysemaSupFacts2: "/images/glysema-sup-facts-2.jpg",
 
@@ -45,7 +46,7 @@ const IMAGES = {
   madeInUSA: "/images/made-in-usa.jpg",
 
   // People
-  shellie: "/images/shellie.jpg",
+  shellie: null,
 };
 
 export default IMAGES;
