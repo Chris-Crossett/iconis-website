@@ -10,15 +10,15 @@ const IMAGES = {
   migraBottle: "/images/migra-bottle.jpg",
   glysemaBottle: "/images/glysema-bottle.jpg",
 
-  // Ingredient photos
+  // Ingredient photos (berberine, antioxidants and chromium are illustrations; originals not recovered)
   capsaicin: "/images/capsaicin.jpg",
   isoflavones: "/images/isoflavones.jpg",
   flaxseed: "/images/flaxseed.jpg",
   sawPalmetto: "/images/saw-palmetto.jpg",
   bVitamins: "/images/b-vitamins.jpg",
-  berberine: null,
-  antioxidants: null,
-  chromium: null,
+  berberine: "/images/berberine.jpg",
+  antioxidants: "/images/antioxidants.jpg",
+  chromium: "/images/chromium.jpg",
 
   // FIXE marketing & lifestyle
   fixeBanner: "/images/fixe-banner.jpg",
