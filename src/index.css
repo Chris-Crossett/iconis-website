@@ -1,3 +1,79 @@
+/* === Theme tokens ===
+   data-theme  = light | dark
+   data-scheme = forest (default) | teal | ocean | plum */
+:root {
+  --bg: #FAFAF7;
+  --surface: #ffffff;
+  --surface-2: #f6f6f3;
+  --text: #1a1a1a;
+  --text-2: #555555;
+  --text-3: #888888;
+  --line: rgba(0, 0, 0, 0.07);
+  --chip: rgba(0, 0, 0, 0.05);
+  --chip-hover: rgba(0, 0, 0, 0.12);
+  --nav-bg: rgba(255, 255, 255, 0.97);
+  --warn: #996633;
+
+  --brand: #2D5016;
+  --brand-bright: #a9cf8c;
+  --brand-soft: #E8F0E0;
+  --brand-soft-light: #E8F0E0;
+  --deep-1: #0B1A0B;
+  --deep-2: #1A3318;
+  --deep-3: #2D5016;
+  --deep-4: #1A3A1A;
+}
+
+[data-scheme='teal'] {
+  --brand: #0b6b6e;
+  --brand-bright: #6fd0d2;
+  --brand-soft: #dff1f1;
+  --brand-soft-light: #dff1f1;
+  --deep-1: #041a1c;
+  --deep-2: #073638;
+  --deep-3: #0b5d60;
+  --deep-4: #083f42;
+}
+
+[data-scheme='ocean'] {
+  --brand: #1A3A5C;
+  --brand-bright: #94bce8;
+  --brand-soft: #E0EBF5;
+  --brand-soft-light: #E0EBF5;
+  --deep-1: #08111d;
+  --deep-2: #10243b;
+  --deep-3: #1f4570;
+  --deep-4: #132c49;
+}
+
+[data-scheme='plum'] {
+  --brand: #6B2D5B;
+  --brand-bright: #dca2cc;
+  --brand-soft: #F3E8F0;
+  --brand-soft-light: #F3E8F0;
+  --deep-1: #1a0a16;
+  --deep-2: #3a1831;
+  --deep-3: #6B2D5B;
+  --deep-4: #431c39;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #101211;
+  --surface: #181b1a;
+  --surface-2: #212524;
+  --text: #ececea;
+  --text-2: #c3c6c3;
+  --text-3: #949996;
+  --line: rgba(255, 255, 255, 0.1);
+  --chip: rgba(255, 255, 255, 0.09);
+  --chip-hover: rgba(255, 255, 255, 0.18);
+  --nav-bg: rgba(16, 18, 17, 0.96);
+  --warn: #d9ab6c;
+  --brand: var(--brand-bright);
+  --brand-soft: var(--deep-3);
+}
+
 /* === Global Reset & Base Styles === */
 *,
 *::before,
@@ -16,8 +92,8 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background: #FAFAF7;
-  color: #1a1a1a;
+  background: var(--bg);
+  color: var(--text);
   font-family: 'DM Sans', sans-serif;
   line-height: 1.6;
   overflow-x: hidden;
@@ -43,7 +119,7 @@ button {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: var(--surface-2);
 }
 ::-webkit-scrollbar-thumb {
   background: #c1c1c1;
@@ -55,6 +131,6 @@ button {
 
 /* Selection color */
 ::selection {
-  background: #2D5016;
+  background: var(--deep-3);
   color: #fff;
 }

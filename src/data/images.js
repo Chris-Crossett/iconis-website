@@ -3,7 +3,8 @@
 
 const IMAGES = {
   // Branding
-  logo: "/images/logo.jpg",
+  logo: "/images/logo-on-light.png",
+  logoOnDark: "/images/logo-on-dark.png",
 
   // Product bottles
   fixeBottle: "/images/fixe-bottle.jpg",

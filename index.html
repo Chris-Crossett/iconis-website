@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Iconis Bioceuticals - Plant-based vitamin supplements for hair, skin, migraine relief, and blood sugar support. Live Free. Live Confident. Live Now." />
     <title>Iconis Bioceuticals | Live Free. Live Confident. Live Now.</title>
+    <script>
+      // Apply the saved theme before first paint so there is no flash
+      (function () {
+        var root = document.documentElement;
+        var mode, scheme;
+        try {
+          mode = localStorage.getItem('iconis-mode');
+          scheme = localStorage.getItem('iconis-scheme');
+        } catch (e) {}
+        root.dataset.theme = mode || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        root.dataset.scheme = scheme || 'forest';
+      })();
+    </script>
     <link rel="icon" type="image/jpeg" href="/images/logo.jpg" />
   </head>
   <body>

@@ -1,8 +1,8 @@
 .trust-bar {
   padding: 60px 24px;
-  background: #fff;
-  border-top: 1px solid rgba(0, 0, 0, 0.04);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
 .trust-bar__inner {
@@ -27,12 +27,12 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.06em;
-  color: #1a1a1a;
+  color: var(--text);
   margin-bottom: 4px;
 }
 
 .trust-bar__desc {
   font-family: 'DM Sans', sans-serif;
   font-size: 13px;
-  color: #999;
+  color: var(--text-3);
 }
