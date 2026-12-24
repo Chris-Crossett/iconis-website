@@ -11,25 +11,23 @@ export default function AboutSection() {
             {IMAGES.shellie && (
               <div className="about-section__photo-wrap">
                 <div className="about-section__photo">
-                  <img src={IMAGES.shellie} alt="Shellie Crossett" />
+                  <img src={IMAGES.shellie} alt="Shellie" />
                 </div>
               </div>
             )}
             <div className="about-section__text">
               <span className="about-section__label">Our Founder</span>
-              <h2 className="about-section__name">Shellie Crossett</h2>
+              <h2 className="about-section__name">Shellie</h2>
               <p className="about-section__credentials">
-                MSN, FNP, NP-C &nbsp;·&nbsp; President
+                Founder &amp; President
               </p>
               <p className="about-section__bio">
-                Trained at the University of Southern Indiana as a Board Certified Family Nurse Practitioner,
-                Shellie started Iconis Bioceuticals with the purpose of providing innovative formulations
+                Shellie is a nurse practitioner who started Iconis Bioceuticals to create formulations
                 that address specific needs of our customers.
               </p>
               <p className="about-section__bio">
-                With a passion for researching ways to help people feel and appear more healthy and confident,
-                she has explored alternative, non-traditional medical approaches with more natural options —
-                achieving her goal of people being able to <em>Live Free. Live Confident. Live Now.</em>
+                She is passionate about researching natural options that help people feel and appear
+                more healthy and confident, so they can <em>Live Free. Live Confident. Live Now.</em>
               </p>
             </div>
           </div>
