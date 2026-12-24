@@ -22,7 +22,7 @@ export default function AboutSection() {
                 Founder &amp; President
               </p>
               <p className="about-section__bio">
-                Shellie is a nurse practitioner who started Iconis Bioceuticals to create formulations
+                Shellie started Iconis Bioceuticals to create formulations
                 that address specific needs of our customers.
               </p>
               <p className="about-section__bio">
