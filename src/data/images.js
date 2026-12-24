@@ -7,19 +7,19 @@ const IMAGES = {
   logoOnDark: "/images/logo-on-dark.png",
 
   // Product bottles
-  fixeBottle: "/images/fixe-bottle.jpg",
-  migraBottle: "/images/migra-bottle.jpg",
-  glysemaBottle: "/images/glysema-bottle.jpg",
+  fixeBottle: "/images/fixe-bottle-cutout.webp",
+  migraBottle: "/images/migra-bottle-cutout.webp",
+  glysemaBottle: "/images/glysema-bottle-cutout.webp",
 
   // Ingredient photos (berberine, antioxidants and chromium are made to match; originals not recovered)
-  capsaicin: "/images/capsaicin.jpg",
-  isoflavones: "/images/isoflavones.jpg",
-  flaxseed: "/images/flaxseed.jpg",
-  sawPalmetto: "/images/saw-palmetto.jpg",
-  bVitamins: "/images/b-vitamins.jpg",
-  berberine: "/images/berberine.jpg",
-  antioxidants: "/images/antioxidants.jpg",
-  chromium: "/images/chromium.jpg",
+  capsaicin: "/images/capsaicin-cutout.webp",
+  isoflavones: "/images/isoflavones-cutout.webp",
+  flaxseed: "/images/flaxseed-cutout.webp",
+  sawPalmetto: "/images/saw-palmetto-cutout.webp",
+  bVitamins: "/images/b-vitamins-cutout.webp",
+  berberine: "/images/berberine-cutout.webp",
+  antioxidants: "/images/antioxidants-cutout.webp",
+  chromium: "/images/chromium-cutout.webp",
 
   // FIXE marketing & lifestyle
   fixeBanner: "/images/fixe-banner.jpg",

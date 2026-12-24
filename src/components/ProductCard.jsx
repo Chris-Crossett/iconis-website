@@ -13,13 +13,13 @@ export default function ProductCard({ product, index, onSelect }) {
     <FadeIn delay={index * 0.15}>
       <div
         className={`product-card ${hovered ? 'product-card--hovered' : ''}`}
-        style={{ '--accent': product.color }}
+        style={{ '--accent': product.color, '--accent-light': product.accentLight }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
         onClick={() => onSelect(product)}
       >
         {/* Image area */}
-        <div className="product-card__image-area" style={{ background: product.accentLight }}>
+        <div className="product-card__image-area">
           <div className="product-card__image-circle" />
           <img
             src={product.image}
