@@ -10,7 +10,7 @@ const IMAGES = {
   migraBottle: "/images/migra-bottle.jpg",
   glysemaBottle: "/images/glysema-bottle.jpg",
 
-  // Ingredient photos (berberine, antioxidants and chromium are illustrations; originals not recovered)
+  // Ingredient photos (berberine, antioxidants and chromium are made to match; originals not recovered)
   capsaicin: "/images/capsaicin.jpg",
   isoflavones: "/images/isoflavones.jpg",
   flaxseed: "/images/flaxseed.jpg",
