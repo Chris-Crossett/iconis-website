@@ -1,6 +1,6 @@
 .contact-section {
   padding: 80px 24px;
-  background: linear-gradient(165deg, #0B1A0B 0%, #1A3318 50%, #2D5016 100%);
+  background: linear-gradient(165deg, var(--deep-1) 0%, var(--deep-2) 50%, var(--deep-3) 100%);
   position: relative;
 }
 

@@ -10,25 +10,25 @@ export default function ProductDetailModal({ product, onClose }) {
 
   return (
     <div className="modal-overlay" onClick={onClose}>
-      <div className="modal" onClick={(e) => e.stopPropagation()}>
+      <div className="modal" style={{ '--accent': product.color, '--accent-light': product.accentLight }} onClick={(e) => e.stopPropagation()}>
         {/* Close button */}
         <button className="modal__close" onClick={onClose}>✕</button>
 
         {/* Header */}
-        <div className="modal__header" style={{ background: product.accentLight }}>
+        <div className="modal__header">
           <div className="modal__image-wrap">
             <div className="modal__image-circle" />
             <img src={product.image} alt={product.name} className="modal__image" />
           </div>
           <div className="modal__info">
-            <span className="modal__tagline" style={{ color: product.color }}>
+            <span className="modal__tagline" style={{ color: 'var(--accent-text)' }}>
               {product.tagline}
             </span>
             <h2 className="modal__name">{product.name}</h2>
             <p className="modal__desc">{product.shortDesc}</p>
             <div className="modal__pricing-row">
               <div className="modal__pricing">
-                <span className="modal__price" style={{ color: product.color }}>
+                <span className="modal__price" style={{ color: 'var(--accent-text)' }}>
                   {product.price}
                 </span>
                 {product.originalPrice && (
@@ -55,7 +55,6 @@ export default function ProductDetailModal({ product, onClose }) {
             {product.wholesale && (
               <div
                 className="modal__wholesale"
-                style={{ background: product.accentLight }}
               >
                 <span>
                   {product.wholesale.label} · {product.wholesale.minOrder.toLocaleString()} Bottle Minimum
@@ -63,7 +62,7 @@ export default function ProductDetailModal({ product, onClose }) {
                 <a
                   href={`mailto:${product.wholesale.email}?subject=Wholesale Inquiry - ${product.name}`}
                   className="modal__wholesale-cta"
-                  style={{ color: product.color }}
+                  style={{ color: 'var(--accent-text)' }}
                 >
                   {product.wholesale.cta}
                 </a>
@@ -80,8 +79,8 @@ export default function ProductDetailModal({ product, onClose }) {
               className={`modal__tab ${tab === t ? 'modal__tab--active' : ''}`}
               onClick={() => setTab(t)}
               style={{
-                color: tab === t ? product.color : '#999',
-                borderBottomColor: tab === t ? product.color : 'transparent',
+                color: tab === t ? 'var(--accent-text)' : 'var(--text-3)',
+                borderBottomColor: tab === t ? 'var(--accent-text)' : 'transparent',
               }}
             >
               {t}
@@ -101,7 +100,7 @@ export default function ProductDetailModal({ product, onClose }) {
                   <div className="modal__ingredient-content">
                     <div className="modal__ingredient-header">
                       <span className="modal__ingredient-name">{ing.name}</span>
-                      <span className="modal__ingredient-amount" style={{ color: product.color }}>
+                      <span className="modal__ingredient-amount" style={{ color: 'var(--accent-text)' }}>
                         {ing.amount}
                       </span>
                     </div>

@@ -13,6 +13,7 @@ export default function ProductCard({ product, index, onSelect }) {
     <FadeIn delay={index * 0.15}>
       <div
         className={`product-card ${hovered ? 'product-card--hovered' : ''}`}
+        style={{ '--accent': product.color }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
         onClick={() => onSelect(product)}
@@ -34,14 +35,14 @@ export default function ProductCard({ product, index, onSelect }) {
 
         {/* Content */}
         <div className="product-card__content">
-          <span className="product-card__tagline" style={{ color: product.color }}>
+          <span className="product-card__tagline" style={{ color: 'var(--accent-text)' }}>
             {product.tagline}
           </span>
           <h3 className="product-card__name">{product.name}</h3>
           <p className="product-card__desc">{product.shortDesc}</p>
           <div className="product-card__footer">
             <div className="product-card__pricing">
-              <span className="product-card__price" style={{ color: product.color }}>
+              <span className="product-card__price" style={{ color: 'var(--accent-text)' }}>
                 {product.price}
               </span>
               {product.originalPrice && (
@@ -50,7 +51,7 @@ export default function ProductCard({ product, index, onSelect }) {
                 </span>
               )}
             </div>
-            <span className="product-card__cta" style={{ color: product.color, borderBottomColor: product.color }}>
+            <span className="product-card__cta" style={{ color: 'var(--accent-text)', borderBottomColor: 'var(--accent-text)' }}>
               Learn More →
             </span>
           </div>

@@ -1,6 +1,6 @@
 .about-section {
   padding: 100px 24px;
-  background: #fff;
+  background: var(--surface);
 }
 
 .about-section__inner {
@@ -24,7 +24,7 @@
   height: 220px;
   border-radius: 50%;
   overflow: hidden;
-  border: 4px solid #E8F0E0;
+  border: 4px solid var(--brand-soft);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
 }
 
@@ -44,14 +44,14 @@
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #2D5016;
+  color: var(--brand);
 }
 
 .about-section__name {
   font-family: 'Cormorant Garamond', serif;
   font-size: 36px;
   font-weight: 600;
-  color: #1a1a1a;
+  color: var(--text);
   margin: 8px 0 8px;
 }
 
@@ -59,7 +59,7 @@
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;
   font-weight: 500;
-  color: #2D5016;
+  color: var(--brand);
   letter-spacing: 0.03em;
   margin-bottom: 16px;
 }
@@ -67,7 +67,7 @@
 .about-section__bio {
   font-family: 'DM Sans', sans-serif;
   font-size: 15px;
-  color: #555;
+  color: var(--text-2);
   line-height: 1.8;
   margin-bottom: 16px;
 }
@@ -82,7 +82,7 @@
   display: flex;
   gap: 32px;
   align-items: center;
-  background: #f9f9f7;
+  background: var(--surface-2);
   padding: 32px 36px;
   flex-wrap: wrap;
 }
@@ -97,14 +97,14 @@
   font-family: 'Cormorant Garamond', serif;
   font-size: 22px;
   font-weight: 600;
-  color: #1a1a1a;
+  color: var(--text);
   margin-bottom: 6px;
 }
 
 .about-section__usa-desc {
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;
-  color: #666;
+  color: var(--text-2);
   line-height: 1.6;
   margin: 0;
 }
