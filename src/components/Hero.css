@@ -175,26 +175,32 @@
 }
 
 .hero__preview-circle {
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  background: #fff;
+  height: 170px;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
-  margin: 0 auto 12px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  transition: all 0.3s;
+  margin: 0 auto 16px;
+  position: relative;
+  transition: transform 0.3s;
 }
 
-.hero__preview-circle:hover {
-  transform: scale(1.08);
+/* soft pool of light so dark bottles stay visible on the dark background */
+.hero__preview-circle::before {
+  content: '';
+  position: absolute;
+  inset: -10% -45%;
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.2), transparent);
+}
+
+.hero__preview:hover .hero__preview-circle {
+  transform: translateY(-6px);
 }
 
 .hero__preview-circle img {
-  width: 68px;
-  height: 68px;
-  object-fit: contain;
+  position: relative;
+  height: 160px;
+  width: auto;
+  filter: drop-shadow(0 14px 14px rgba(0, 0, 0, 0.45));
 }
 
 .hero__preview-label {

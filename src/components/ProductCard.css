@@ -18,6 +18,7 @@
   align-items: center;
   position: relative;
   overflow: hidden;
+  background: var(--panel);
 }
 
 .product-card__image-circle {
@@ -129,8 +130,22 @@
   --accent-text: color-mix(in srgb, var(--accent) 55%, white);
 }
 
-/* Bottle photos are on white: multiply drops the white box into the tinted panel */
 .product-card__image,
 .modal__image {
-  mix-blend-mode: multiply;
+  filter: drop-shadow(0 14px 14px rgba(0, 0, 0, 0.25));
+}
+
+.product-card__image-area,
+.modal__header {
+  --panel: var(--accent-light);
+}
+
+[data-theme='dark'] .product-card__image-area,
+[data-theme='dark'] .modal__header {
+  --panel: color-mix(in srgb, var(--accent) 42%, var(--surface));
+}
+
+[data-theme='dark'] .product-card__image-circle,
+[data-theme='dark'] .modal__image-circle {
+  background: rgba(255, 255, 255, 0.1);
 }
